@@ -13,6 +13,3 @@ if [ "$?" == "0" ]; then
     chmod +x "$BUILD.bin"
     echo "El binario de Linux x64 fue creado con exito"
 fi
-
-
-mv "$BUILD.bin" /home/joaco/

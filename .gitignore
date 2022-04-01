@@ -1,5 +1,4 @@
-
-    testing/*
-    *.sh
-    .vscode/*
-    
+testing/*
+.vscode/*
+make.sh
+test.sh
